@@ -1,0 +1,28 @@
+<div class="card">
+  <img [src]="hotel.featuredImage" alt="" />
+
+  <h2>{{ hotel.name }}</h2>
+  <p>{{ hotel.city }} - {{ hotel.address }}</p>
+
+  <div class="rooms">
+    @for (item of hotel.rooms; track $index) {
+      <div class="room">
+        <img [src]="item.images[0].source" alt="" />
+
+        <h3>{{ item.name }}</h3>
+        <p>Guests: {{ item.maximumGuests }}</p>
+
+        <p class="price">
+          € {{ item.pricePerNight }} / night
+        </p>
+
+        <button
+          routerLink="/booking"
+          [queryParams]="{ id: item.id }"
+        >
+          Book Now
+        </button>
+      </div>
+    }
+  </div>
+</div>

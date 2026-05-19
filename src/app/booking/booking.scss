@@ -1,0 +1,59 @@
+.booking-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px; /* დაშორება ლეიბლსა და ინფუთს შორის */
+}
+
+.form-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #555;
+  margin-left: 5px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #eee; /* ოდნავ სქელი ჩარჩო */
+  border-radius: 10px;
+  font-size: 15px;
+  background-color: #f9f9f9;
+  transition: all 0.2s ease;
+}
+
+input:focus {
+  border-color: #4a90e2;
+  background-color: #fff;
+  outline: none;
+  box-shadow: 0 0 8px rgba(74, 144, 226, 0.1);
+}
+
+.full-width {
+  grid-column: span 2;
+}
+
+.submit-btn {
+  grid-column: span 2;
+  background: linear-gradient(135deg, #4a90e2, #357abd);
+  color: white;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  box-shadow: 0 4px 15px rgba(74, 144, 226, 0.3);
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(74, 144, 226, 0.4);
+}

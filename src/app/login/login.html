@@ -1,0 +1,21 @@
+<div class="login-container">
+  <form #loginForm="ngForm" (ngSubmit)="onLogin(loginForm)" class="login-form">
+    <h2>Login</h2>
+
+    <div class="form-group">
+      <label>ელ-ფოსტა</label>
+      <input type="email" name="email" ngModel placeholder="Email" required />
+    </div>
+
+    <div class="form-group">
+      <label>პაროლი</label>
+      <input type="password" name="password" ngModel placeholder="Password" required />
+    </div>
+
+    <button type="submit">Login</button>
+
+    <p class="register-link">
+      Don't have an account? <a routerLink="/register">Register</a>
+    </p>
+  </form>
+</div>

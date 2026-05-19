@@ -1,0 +1,28 @@
+<div class="container" style="padding: 20px; max-width: 600px; margin: 0 auto;">
+
+  @if (bookingData) {
+    <div style="border: 1px solid #ced4da; padding: 20px; border-radius: 8px; background-color: #f8f9fa;">
+      <h2 style="color: #28a745;">🎉 ჯავშანი წარმატებით დასრულდა!</h2>
+      <p><strong>ჯავშნის ID:</strong> {{ bookingData.bookingId }}</p>
+      
+      <hr>
+      
+      <h3>სტუმრის ინფორმაცია:</h3>
+      <p><strong>სახელი და გვარი:</strong> {{ bookingData.customerInfo?.customerName }}</p>
+      <p><strong>ტელეფონი:</strong> {{ bookingData.customerInfo?.customerPhone }}</p>
+      <p><strong>პირადი ნომერი:</strong> {{ bookingData.customerInfo?.customerId }}</p>
+      <p><strong>პერიოდი:</strong> {{ bookingData.customerInfo?.checkInDate }} -დან {{ bookingData.customerInfo?.checkOutDate }} -მდე</p>
+      
+      <hr>
+      
+      <h3>ოთახის ინფორმაცია:</h3>
+      <p><strong>ოთახის ID:</strong> {{ bookingData.roomInfo?.id }}</p>
+      <p><strong>ფასი ღამეში:</strong> {{ bookingData.roomInfo?.pricePerNight }} ₾</p>
+    </div>
+  } @else {
+    <div style="color: red; text-align: center; margin-top: 50px;">
+      <h3>აქტიური ჯავშანი არ მოიძებნა.</h3>
+    </div>
+  }
+
+</div>

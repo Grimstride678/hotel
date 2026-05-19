@@ -1,0 +1,36 @@
+<div class="register-container">
+  <form #registerForm="ngForm" (ngSubmit)="register(registerForm)" class="register-form">
+    <h2>რეგისტრაცია</h2>
+
+    <div class="form-group">
+      <label>სახელი</label>
+      <input type="text" name="firstName" ngModel placeholder="სახელი" required />
+    </div>
+
+    <div class="form-group">
+      <label>გვარი</label>
+      <input type="text" name="lastName" ngModel placeholder="გვარი" required />
+    </div>
+
+    <div class="form-group">
+      <label>ელ-ფოსტა</label>
+      <input type="email" name="email" ngModel placeholder="Example@gmail.com" required />
+    </div>
+
+    <div class="form-group">
+      <label>ტელეფონის ნომერი</label>
+      <input type="text" name="phoneNumber" ngModel placeholder="5xx xx xx xx" required />
+    </div>
+
+    <div class="form-group">
+      <label>პაროლი</label>
+      <input type="password" name="password" ngModel placeholder="პაროლი" required />
+    </div>
+
+    <button type="submit">რეგისტრაცია</button>
+
+    <p class="login-link">
+      უკვე გაქვთ პროფილი? <a routerLink="/login">შესვლა</a>
+    </p>
+  </form>
+</div>

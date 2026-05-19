@@ -1,0 +1,82 @@
+<div class="container">
+  <form #bookForm="ngForm" (ngSubmit)="book(bookForm)" class="booking-form">
+    <div class="form-group">
+      <label>შემოსვლის თარიღი</label>
+      <input 
+        type="date" 
+        name="checkInDate" 
+        ngModel 
+        [min]="todayDate" 
+        (change)="onCheckInChange($event)" 
+        required />
+    </div>
+
+    <div class="form-group">
+      <label>გასვლის თარიღი</label>
+      <input 
+        type="date" 
+        name="checkOutDate" 
+        ngModel 
+        [min]="minCheckOutDate" 
+        required />
+    </div>
+
+    <div class="form-group">
+      <label>სრული სახელი</label>
+      <input 
+        type="text" 
+        name="customerName" 
+        [ngModel]="defaultName" 
+        placeholder="სახელი და გვარი" 
+        required />
+    </div>
+
+    <div class="form-group">
+      <label>პირადი ნომერი</label>
+      <input 
+        type="text" 
+        name="customerId" 
+        ngModel 
+        placeholder="XXXXXXXXXXX" 
+        required />
+    </div>
+
+    <div class="form-group full-width">
+      <label>ტელეფონის ნომერი</label>
+      <input 
+        type="text" 
+        name="customerPhone" 
+        [ngModel]="defaultPhone" 
+        placeholder="5xx xx xx xx" 
+        required />
+    </div>
+
+    <button type="submit" class="submit-btn">დაჯავშნა</button>
+  </form>
+</div>
+<!-- "id": 0,
+  "roomID": 0,
+  "checkInDate": "2026-04-20T15:43:13.194Z",
+  "checkOutDate": "2026-04-20T15:43:13.194Z",
+  "totalPrice": 0,
+  "isConfirmed": true,
+  "customerName": "string",
+  "customerId": "string",
+  "customerPhone": "string" -->
+
+<!-- 
+  checkInDate
+: 
+"2030-04-21"
+checkOutDate
+: 
+"2030-04-22"
+customerId
+: 
+"fd"
+customerName
+: 
+"ds"
+customerPhone
+: 
+"fdg" -->

@@ -1,0 +1,17 @@
+<div class="container">
+  @for (item of hotelArr; track $index) {
+    <div class="card">
+      <img [src]="item.featuredImage" alt="" />
+
+      <h2>{{ item.name }}</h2>
+      <p>{{ item.city }} - {{ item.address }}</p>
+
+      <button
+        routerLink="/room"
+        [queryParams]="{ id: item.id }"
+      >
+        See Rooms
+      </button>
+    </div>
+  }
+</div>
